@@ -1,0 +1,3 @@
+model,loss_flights,detected_events,missed_events,event_detection_rate,mean_warning_lead,median_warning_lead,early_warning_flights,false_alarm_flights,no_loss_flights,false_alarm_flight_rate,false_positive_records,false_positive_rate
+Logistic Regression V1,38,38,0,1.0,10.0,10.0,38,25,62,0.4032258064516129,1199,0.15305080418687772
+Random Forest V2,38,38,0,1.0,9.31578947368421,10.0,18,14,62,0.22580645161290322,135,0.017232575950982897

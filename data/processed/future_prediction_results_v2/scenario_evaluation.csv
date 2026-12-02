@@ -1,0 +1,6 @@
+scenario,flights,records,positive_records,false_positives,false_negatives,predicted_risk_percent,mean_risk_score_percent
+delayed_loss,24,1756,240,57,22,15.66,17.09
+link_loss,14,451,140,5,4,31.26,31.19
+recovery,24,1684,0,52,0,3.09,3.11
+stable,28,3813,0,0,0,0.0,0.01
+weak_stable,10,510,0,21,0,4.12,9.9
